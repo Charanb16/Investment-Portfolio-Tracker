@@ -1,0 +1,207 @@
+.body {
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+.c1 {
+    background-color: #0048ff;
+    text-align: center;
+
+}
+
+.h {
+    color: white;
+}
+
+.p{
+    color: white;
+}
+
+.Toggle {
+    background-color: white;
+    color: #565656;
+    text-align: center;
+    border-radius: 10px;
+    border: white;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+/* Portfolio Summary */
+.ps {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    background-color: #fafafa;
+    padding: 20px;
+    margin: auto;
+    border-radius: 10px;
+    width: 300px;
+    margin-top: 20px;
+}
+.tv {
+    background-color: #fff;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+.tgl {
+    background-color: #fff;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+.ar {
+    background-color: #fff;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+/* invest */
+.invdet {
+    background-color: #fafafa;
+    padding: 20px;
+    margin: auto;
+    border-radius: 10px;
+    width: 300px;
+    margin-top: 20px;
+    
+}
+.ts {
+    background-color: #fff;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+input {
+    width: 100%;
+}
+.q {
+    background-color: #fff;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+.pp {
+    background-color: #fff;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+.pd {
+    background-color: #fff;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+.ai {
+    background-color: #0048ff;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+    border: white;
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 10px;    
+}
+.s {
+    font-size: 25px;
+    line-height: 0;
+    padding-top: 2px;
+}
+
+.f {
+    text-align: center;
+    padding: 20px;
+    background-color: #242424;
+    color: white;
+    margin-top: 20px;
+}
+.a {
+    color: white;
+    text-decoration: none;
+}
+
+/* --- Table Card Styling --- */
+.tab-card {
+    background-color: #fafafa;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 800px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background-color: #0048ff;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    color: #333; /* Default dark text for light mode */
+}
+
+/* --- DARK MODE TABLE FIX --- */
+body.dark-mode .tab-card {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+body.dark-mode td {
+    color: white !important; /* Forces text to be white in dark mode */
+    border-bottom: 1px solid #444;
+}
+
+body.dark-mode th {
+    background-color: #0033bb; /* Slightly darker blue for header */
+}
+
+/* --- Keep all your original CSS above this line --- */
+
+/* This only triggers when you click the Dark Mode button */
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/* This changes your white cards to dark grey */
+body.dark-mode .ps, 
+body.dark-mode .invdet,
+body.dark-mode .tv,
+body.dark-mode .tgl,
+body.dark-mode .ar,
+body.dark-mode .ts,
+body.dark-mode .q,
+body.dark-mode .pp,
+body.dark-mode .pd {
+    background-color: #1e1e1e; /* Darker grey for cards */
+    color: white;               /* White text for visibility */
+    border: 1px solid #333;    /* Subtle border so cards don't disappear */
+}
+
+/* This ensures you can see what you are typing in the boxes */
+body.dark-mode input {
+    background-color: #2c2c2c;
+    color: white;
+    border: 1px solid #444;
+}
+
+/* Makes the table readable in dark mode */
+body.dark-mode table {
+    background-color: #1e1e1e;
+    color: white;
+}

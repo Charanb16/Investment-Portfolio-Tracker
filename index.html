@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Investment Portfolio Tracker</title>
+</head>
+<body>
+    <div class="c1">
+    <h1 class="h">Investment Portfolio Tracker</h1>
+    <p class="p"> Manage and analyze your investment with ease.</p>
+    <button class="Toggle">&#127772 Dark Mode</button>
+    </div>
+    <!-- Portfolio Summary -->
+    
+    <section class="ps">
+        <h2>Portfolio Summary</h2>   
+        <div class="tv">
+            <p>Total Value</p>
+            <p>$0.00</p>
+        </div>
+        <div class="tgl">
+            <p>Total Gain/Loss</p>
+            <p>$0.00</p>
+        </div>
+        <div class="ar">
+            <p>Annual Return</p>
+            <p>0.00%</p>
+    </div>
+    </section>
+    
+    <!-- Investment Details -->
+     <section>
+    <div class="invdet">
+        <h2>Add Investment</h2>
+    <div class="ts">
+            <p>Ticker Symbol</p>
+            <input type="text" placeholder="e.g., AAPL" value=" ">
+        </div>
+        <div class="q">
+            <p>Quantity</p>
+            <input type="number" placeholder="e.g. 10" value="">
+        </div>
+        <div class="pp">
+            <p>Purchase Price</p>
+            <input type="number" placeholder="e.g. 150.00" value="">
+        </div>
+        <div class="pd">
+            <p>Purchase Date</p>
+            <input type="date">
+        </div>
+        <div>
+            <button class="ai" onclick="addInvestment()"><span class="s">+</span> Add Investment</button>
+        </div>
+    </div>
+    </section>
+<!-- Table of Investments -->
+    <section class="tab-container">
+    <div class="tab-card">
+        <h2>Your Holdings</h2>
+        <div class="tab-responsive">
+            <table id="holdings-table">
+                <thead>
+                    <tr>
+                        <th>Ticker</th>
+                        <th>Qty</th>
+                        <th>Buy Price</th>
+                        <th>Total Value</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+    <footer class="f">
+        <p>&copy; 2024 Investment Portfolio Tracker. All rights reserved.</p>
+        <a class="a" href="#">Privacy Policy</a> | <a class="a" href="#">Terms of Service</a>
+    </footer>
+ <script src="script.js"></script>
+</body>
+</html>
